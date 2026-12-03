@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "hu.learningsupport.connect",
+      "sha256_cert_fingerprints": ["75:41:94:BD:9A:B6:2B:56:1D:D6:C0:3C:AD:29:65:29:DF:F0:2D:B4:E3:45:36:6D:53:EB:10:26:19:C5:18:2F"]
+    }
+  }
+]
