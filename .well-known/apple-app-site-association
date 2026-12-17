@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["PJFVX4R464.hu.elws.learningsupport.connect"],
+        "components": [
+          { "/": "/connect/invite/" },
+          { "/": "/connect/task/" },
+          { "/": "/connect/care/invite/" },
+          { "/": "/connect/care/return/" }
+        ]
+      }
+    ]
+  }
+}
