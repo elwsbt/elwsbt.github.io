@@ -1,0 +1,39 @@
+:root {
+  color-scheme: light dark;
+  --surface: #f5f8f6;
+  --panel: #fff;
+  --ink: #14332a;
+  --secondary: #3e5a50;
+  --accent: #ffce6b;
+  --outline: #c6d8cf;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --surface: #101f1a; --panel: #172a22; --ink: #e8f4ec; --secondary: #b7cec0; --outline: #415b4e; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--surface); color: var(--ink); font: 1.08rem/1.6 system-ui, sans-serif; }
+main { width: min(100% - 2rem, 64rem); margin: 3rem auto; }
+.brand { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; }
+.brand img { border-radius: 1.25rem; }
+.product, .publisher { margin: 0; }
+.product { font-size: 1.7rem; font-weight: 800; }
+.publisher, .fineprint, footer { font-size: 0.96rem; color: var(--secondary); }
+.intro { border-radius: 1.5rem; padding: clamp(1.3rem, 6vw, 3.9rem); background: #153a31; color: #f6f9f6; }
+.intro .fineprint { color: #ccdfd3; }
+h1 { margin: 0 0 .75rem; font-size: clamp(2rem, 6vw, 3.65rem); line-height: 1.12; }
+h2 { margin: 0; font-size: 1.2rem; }
+p { max-width: 62ch; }
+.button, button {
+  display: inline-flex; min-height: 3rem; align-items: center; justify-content: center;
+  font: inherit; font-weight: 750; padding: .6rem 1.05rem; border: 0;
+  border-radius: .85rem; background: var(--accent); color: #252100; text-decoration: none; cursor: pointer;
+}
+.button + button { margin: .55rem 0 0 .35rem; }
+:where(a, button):focus-visible { outline: 3px solid #5ec281; outline-offset: 4px; }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: .85rem; margin: 1rem 0; }
+article { background: var(--panel); border: 1px solid var(--outline); border-radius: 1rem; padding: 1.25rem; }
+article p { color: var(--secondary); margin-bottom: 0; }
+footer { display: flex; padding: 1rem 0; gap: 1rem; justify-content: space-between; flex-wrap: wrap; }
+footer a { color: inherit; }
+#note { white-space: pre-wrap; overflow-wrap: anywhere; }
+[hidden] { display: none !important; }
