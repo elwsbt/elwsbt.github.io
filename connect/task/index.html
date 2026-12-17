@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="hu">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://xxpyqgwqysubjuqefttw.supabase.co; base-uri 'none'; form-action 'none'">
+<title>Teendőmeghívó – Connect</title>
+<link rel="stylesheet" href="../connect.css">
+<script src="task.js" defer></script>
+<main>
+  <header class="brand">
+    <img src="../care/logo.png" width="60" height="60" alt="">
+    <div><p class="product">Connect</p><p class="publisher">Teendőmeghívó</p></div>
+  </header>
+  <article>
+    <h1 id="title">Teendő megnyitása</h1>
+    <p id="status" role="status">A teendő betöltése…</p>
+    <p id="sender" hidden></p>
+    <p id="date" hidden></p>
+    <p id="note" hidden></p>
+    <p id="task-link" hidden><a id="url" href="#">A teendő hivatkozása</a></p>
+    <a class="button" id="open" hidden>Megnyitás a Connectben</a>
+    <button id="calendar" hidden>Mentés a naptárba</button>
+  </article>
+  <footer><a href="../">A Connect ismertetése</a></footer>
+</main>
+</html>
